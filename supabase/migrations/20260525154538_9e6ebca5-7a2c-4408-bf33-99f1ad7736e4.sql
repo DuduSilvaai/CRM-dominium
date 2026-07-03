@@ -1,0 +1,1 @@
+UPDATE public.lead_import_batches SET status='cancelled', cancel_requested=true WHERE status IN ('processing','paused');

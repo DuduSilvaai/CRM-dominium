@@ -1,0 +1,125 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 220 14% 91%;
+    --foreground: 220 30% 11%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 30% 11%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 30% 11%;
+
+    --primary: 220 70% 50%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 30% 93%;
+    --secondary-foreground: 220 30% 11%;
+
+    --muted: 220 20% 93%;
+    --muted-foreground: 220 16% 47%;
+
+    --accent: 45 90% 50%;
+    --accent-foreground: 220 30% 11%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+
+    --border: 220 20% 91%;
+    --input: 220 20% 91%;
+    --ring: 220 70% 50%;
+
+    --radius: 0.75rem;
+    --shadow-card: 0 1px 3px 0 rgb(0 0 0 / 0.04), 0 1px 2px -1px rgb(0 0 0 / 0.04);
+    --shadow-card-hover: 0 4px 6px -1px rgb(0 0 0 / 0.06), 0 2px 4px -2px rgb(0 0 0 / 0.06);
+
+    --chart-1: 220 70% 50%;
+    --chart-2: 142 76% 36%;
+    --chart-3: 45 90% 50%;
+    --chart-4: 280 80% 55%;
+    --chart-5: 340 82% 52%;
+  }
+
+  .dark {
+    --background: 220 25% 7%;
+    --foreground: 220 20% 98%;
+
+    --card: 220 25% 11%;
+    --card-foreground: 220 20% 98%;
+
+    --popover: 220 25% 11%;
+    --popover-foreground: 220 20% 98%;
+
+    --primary: 220 70% 50%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 20% 17%;
+    --secondary-foreground: 220 20% 98%;
+
+    --muted: 220 20% 17%;
+    --muted-foreground: 220 15% 65%;
+
+    --accent: 45 90% 50%;
+    --accent-foreground: 220 25% 7%;
+
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 220 20% 98%;
+
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+
+    --border: 220 20% 17%;
+    --input: 220 20% 17%;
+    --ring: 220 70% 50%;
+
+    --chart-1: 220 70% 50%;
+    --chart-2: 142 76% 36%;
+    --chart-3: 45 90% 50%;
+    --chart-4: 280 80% 55%;
+    --chart-5: 340 82% 52%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Sora', sans-serif;
+  }
+}
+
+/* Clean header border */
+.header-clean-border {
+  border-bottom: 1px solid hsl(var(--border));
+}
+
+/* Prevent text selection and scroll during drag operations */
+body.is-dragging,
+body.is-dragging * {
+  user-select: none !important;
+  -webkit-user-select: none !important;
+}
+
+body.is-dragging {
+  overflow: hidden !important;
+  touch-action: none !important;
+}

@@ -1,0 +1,2 @@
+ALTER TABLE public.leads DROP CONSTRAINT leads_status_check;
+ALTER TABLE public.leads ADD CONSTRAINT leads_status_check CHECK (status = ANY (ARRAY['active'::text, 'inactive'::text, 'won'::text, 'lost'::text]));

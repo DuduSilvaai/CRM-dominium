@@ -1,0 +1,1 @@
+ALTER TABLE public.construtoras ADD COLUMN IF NOT EXISTS tipo text NOT NULL DEFAULT 'construtora' CHECK (tipo IN ('construtora','proprietario'));

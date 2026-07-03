@@ -1,0 +1,7 @@
+project_id = "aneinxpxwspgxdhwmtkc"
+
+[functions.whatsapp-webhook]
+verify_jwt = false
+
+[functions.processar-agenda-automacao]
+verify_jwt = false
